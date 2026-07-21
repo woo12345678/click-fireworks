@@ -1,0 +1,6 @@
+{
+  "name":"night-pop-fireworks",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{"test":"node tests/physics.test.js && node tests/audio.test.js && node tests/ui.test.js","start":"python3 -m http.server 4176 --bind 127.0.0.1"}
+}
